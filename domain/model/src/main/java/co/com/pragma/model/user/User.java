@@ -1,0 +1,40 @@
+package co.com.pragma.model.user;
+
+import java.time.LocalDate;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder(toBuilder = true)
+public class User {
+
+    private String id;
+
+    private String name;
+
+    private String lastname;
+
+    private String email;
+
+    private LocalDate birthDate;
+
+    private String address;
+
+    private String phoneNumber;
+
+    private Integer baseSalary;
+
+    private LocalDate createdAt;
+
+    public void setCreatedAt() {
+        this.createdAt = LocalDate.now();
+    }
+}

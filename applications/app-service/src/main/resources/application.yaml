@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+cors:
+  allowed-origins: "http://localhost:4200,http://localhost:8080"
+
+routes:
+  paths:
+     users: "/api/v1/users"
+
+spring:
+  application:
+    name: crediya
+
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/crediya
+    username: postgres
+    password: postgres
+
